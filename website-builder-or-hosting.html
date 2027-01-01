@@ -132,6 +132,66 @@ footer.site p { margin: 0 0 0.4rem; }
   .cta p { color: #000; }
   .btn { color: #000 !important; border: 1px solid #000; background: #fff; }
 }
+
+.ghs-newsletter {
+  margin: 2rem 0 1.5rem;
+  padding: 1.4rem;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--navy);
+  border-radius: 0.6rem;
+  color: var(--ink);
+}
+.ghs-newsletter h2 {
+  font-family: "Source Serif 4", Georgia, "Times New Roman", serif;
+  font-size: 1.35rem;
+  line-height: 1.25;
+  color: var(--navy);
+  margin: 0 0 0.5rem;
+}
+.ghs-newsletter p { margin: 0 0 1rem; font-size: 1rem; }
+.ghs-newsletter-row { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+.ghs-newsletter input[type="email"] {
+  flex: 1 1 14rem;
+  min-width: 0;
+  font: inherit;
+  padding: 0.65rem 0.75rem;
+  border: 1px solid #b8afa3;
+  border-radius: 0.35rem;
+  background: #fff;
+  color: var(--ink);
+}
+.ghs-newsletter button {
+  font: inherit;
+  font-weight: 700;
+  background: var(--navy);
+  color: #fff;
+  border: 0;
+  border-radius: 0.35rem;
+  padding: 0.65rem 1.1rem;
+  cursor: pointer;
+}
+.ghs-newsletter button:hover { background: var(--navy-dark); }
+.ghs-newsletter button:disabled { opacity: 0.65; cursor: default; }
+.ghs-newsletter .ghs-consent { margin: 0.6rem 0 0; font-size: 0.85rem; color: var(--muted); }
+.ghs-newsletter .ghs-status { margin: 0.6rem 0 0; font-weight: 600; }
+.ghs-newsletter .ghs-status:empty { display: none; }
+.ghs-newsletter .ghs-error { color: #9b2c1f; }
+.ghs-newsletter .ghs-hp {
+  position: absolute;
+  left: -10000px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+footer.site .ghs-newsletter {
+  margin: 0 0 1.4rem;
+  background: transparent;
+  border-top-width: 1px;
+  padding: 0;
+  border: 0;
+}
+@media print { .ghs-newsletter { display: none; } }
 </style>
   <meta property="og:title" content="Website Builder or Hosting: Which Does a Tradie Actually Need? | Global Hosting Services">
   <meta property="og:description" content="A practical comparison of website builder and cPanel hosting for Aussie tradies. What each is for, current prices ex GST, and a simple way to choose.">
@@ -186,6 +246,21 @@ footer.site p { margin: 0 0 0.4rem; }
 <p><strong><a href="https://globalhostingservices.com.au/web-builder/">See the website builder</a><strong> · </strong><a href="https://globalhostingservices.com.au/web-hosting/">See web hosting</a></strong></p>
 <p>Global Hosting Services, Melbourne. Phone 03 9123 4519, or sales@globalallsupplies.com.au.</p>
     </article>
+    <section class="ghs-newsletter" aria-labelledby="ghs-newsletter-guide-title">
+      <h2 id="ghs-newsletter-guide-title">Get website, domain and email tips by email</h2>
+      <p>Occasional practical tips from Global Hosting Services to help your business get more quotes online.</p>
+      <form class="ghs-newsletter-form" data-placement="guide" action="https://buildanddevelop.com.au/api/newsletter" method="post" novalidate>
+        <div class="ghs-hp" aria-hidden="true"><label>Leave blank<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+        <label for="ghs-newsletter-guide-email" style="display:block;font-weight:600;margin-bottom:0.3rem;">Email address</label>
+        <div class="ghs-newsletter-row">
+          <input id="ghs-newsletter-guide-email" type="email" name="email" inputmode="email" autocomplete="email" required maxlength="200" placeholder="Your email address">
+          <button type="submit">Subscribe</button>
+        </div>
+        <p class="ghs-consent">We'll email you occasionally. Unsubscribe anytime.</p>
+      </form>
+      <p class="ghs-status" role="status" aria-live="polite"></p>
+      <noscript><p>Please enable JavaScript to subscribe.</p></noscript>
+    </section>
     <div class="cta">
       <p>Global Hosting Services can get the domain, email and hosting or website builder in place. Prices on the storefront are ex GST.</p>
       <div class="btn-row">
@@ -195,11 +270,78 @@ footer.site p { margin: 0 0 0.4rem; }
     </div>
     <p class="related">More guides: <a href="professional-email.html">Professional email</a> <a href="register-com-au-domain.html">Registering a .com.au</a> <a href="tradie-website-essentials.html">Five things for a tradie site</a></p>
     <footer class="site">
+    <section class="ghs-newsletter" aria-labelledby="ghs-newsletter-footer-title">
+      <h2 id="ghs-newsletter-footer-title">Get website, domain and email tips by email</h2>
+      <p>Occasional practical tips from Global Hosting Services to help your business get more quotes online.</p>
+      <form class="ghs-newsletter-form" data-placement="footer" action="https://buildanddevelop.com.au/api/newsletter" method="post" novalidate>
+        <div class="ghs-hp" aria-hidden="true"><label>Leave blank<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+        <label for="ghs-newsletter-footer-email" style="display:block;font-weight:600;margin-bottom:0.3rem;">Email address</label>
+        <div class="ghs-newsletter-row">
+          <input id="ghs-newsletter-footer-email" type="email" name="email" inputmode="email" autocomplete="email" required maxlength="200" placeholder="Your email address">
+          <button type="submit">Subscribe</button>
+        </div>
+        <p class="ghs-consent">We'll email you occasionally. Unsubscribe anytime.</p>
+      </form>
+      <p class="ghs-status" role="status" aria-live="polite"></p>
+      <noscript><p>Please enable JavaScript to subscribe.</p></noscript>
+    </section>
       <p><strong>Global Hosting Services</strong> is run by Global All Supplies, Port Melbourne, Victoria. ABN 58 150 456 769.</p>
       <p>Phone <a href="tel:+61391234519">03 9123 4519</a> · <a href="mailto:sales@globalallsupplies.com.au">sales@globalallsupplies.com.au</a> · <a href="https://globalhostingservices.com.au/">globalhostingservices.com.au</a></p>
       <p>PO Box 369, Port Melbourne VIC 3207. This page is general information, not legal advice. .com.au eligibility is set by auDA and can change; check the current rules if you are unsure.</p>
       <nav aria-label="Social media" style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 18px; margin-top: 14px; margin-bottom: 10px; font-size: 14px; line-height: 1.5; font-weight: 400"><a href="https://www.facebook.com/people/Global-Hosting-Services/61551056361146/" target="_blank" rel="noopener" aria-label="Global Hosting Services on Facebook (opens in a new tab)" style="color: inherit; text-decoration: underline; text-underline-offset: 3px">Facebook</a><a href="https://www.instagram.com/globalhostingservices/" target="_blank" rel="noopener" aria-label="Global Hosting Services on Instagram (opens in a new tab)" style="color: inherit; text-decoration: underline; text-underline-offset: 3px">Instagram</a></nav>
     </footer>
   </main>
+<script>
+(function () {
+  var forms = document.querySelectorAll('form.ghs-newsletter-form');
+  Array.prototype.forEach.call(forms, function (form) {
+    var email = form.querySelector('input[type="email"]');
+    var hp = form.querySelector('input[name="website"]');
+    var button = form.querySelector('button[type="submit"]');
+    var status = form.parentNode.querySelector('.ghs-status');
+    function show(message, isError) {
+      status.textContent = message;
+      status.className = 'ghs-status' + (isError ? ' ghs-error' : '');
+    }
+    form.addEventListener('submit', function (event) {
+      event.preventDefault();
+      var value = email.value.trim();
+      if (value.length > 200 || !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(value)) {
+        show('Please enter a valid email address.', true);
+        email.focus();
+        return;
+      }
+      button.disabled = true;
+      button.textContent = 'Subscribing…';
+      show('', false);
+      fetch('https://buildanddevelop.com.au/api/newsletter', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          email: value,
+          website: hp.value,
+          site: 'ghsguides',
+          placement: form.getAttribute('data-placement'),
+          page: window.location.pathname
+        })
+      }).then(function (response) {
+        return response.json().catch(function () { return {}; }).then(function (data) {
+          if (response.ok && data.ok) {
+            form.hidden = true;
+            show('Thanks for subscribing.', false);
+          } else {
+            show(data.message || 'Something went wrong. Please try again later.', true);
+          }
+        });
+      }).catch(function () {
+        show('Something went wrong. Please check your connection and try again.', true);
+      }).then(function () {
+        button.disabled = false;
+        button.textContent = 'Subscribe';
+      });
+    });
+  });
+})();
+</script>
 </body>
 </html>
